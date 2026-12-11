@@ -1,15 +1,15 @@
 #Bu kodda sayıyı bilgisayardan değilde ben tuttup bilgisayara sordum.
 import random
+sayi=random.randint(1,100)
 sayac=0
 print("1 ile 100 arasından bir sayı tuttum.Bil bakalım!")
 while True:
-    sayi=random.randint(1,100)
+    a=int(input("Tahminin:"))
     sayac+=1
-    print("Tahminin:",sayi)
-    if sayi<59:
+    if a<sayi:
      print("Daha büyük bir sayı söyle") 
-    elif sayi>59:
+    elif a>sayi:
      print("Daha küçük bir sayı söyle")
-    elif sayi==59:
+    elif a==sayi:
      print(f"Tebrikler {sayac}.denemede sayıyı buldun!")  
      break     

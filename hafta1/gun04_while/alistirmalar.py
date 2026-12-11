@@ -37,4 +37,4 @@ sayi=2
 while sayi <=20:
    print(sayi)
    sayi+=2
-print("-"*30)   
+print("-"*30 )   

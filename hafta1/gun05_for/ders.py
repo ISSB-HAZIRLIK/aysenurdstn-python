@@ -11,7 +11,7 @@ for b in range(1,11):
     carpi=b*3
     print(carpi)
 print("*"*30)        
-#
+#kırmız,sarı,yeşil,mavi renkleri ekle ama döngü maviye gelince döngüden çık.
 renkler=["kırmızı","sarı","yeşil","mavi"]
 for c in renkler:
     if c =="mavi":

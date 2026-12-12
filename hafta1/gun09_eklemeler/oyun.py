@@ -49,5 +49,5 @@ while True:
      print("Lütfen sayı girin")
     b= input("Tekrar oynamak ister misin?(evet/hayır)") 
     if  b!="evet":
-     print("Oyun bitti görüşürüz!")#Burda hayır ise sonlandırmaya çalıştım ama kodum ilerlemiyor biyerde hata mı var?
+     print("Oyun bitti görüşürüz!")#Burda hayır ise sonlandırmaya çalıştım ama kodum ilerlemiyor biyerde hata mı var? 
     break

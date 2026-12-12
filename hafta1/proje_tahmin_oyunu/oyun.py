@@ -1,4 +1,4 @@
-#Bu kodda sayıyı bilgisayardan değilde ben tuttup bilgisayara sordum.
+#Bu kodda bilgisayar ile bir oyun oynuyoruz bilgisayardan bizim için bir sayı tutmasını isteyip o saı hakkında tahminlerde bulunuyoruz.
 import random
 sayi=random.randint(1,100)
 sayac=0

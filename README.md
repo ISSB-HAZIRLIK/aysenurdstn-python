@@ -10,7 +10,7 @@ Merhaba,Ben Ayşe Nur Yazılım geliştirme ve Python becerilerimi pekiştirmek 
 - **gun05_for:** Belirli aralıklarda işlem yapmak için `for` döngüsü ve `range()` fonksiyonu uygulandı.
 - **gun06_problemler:** Öğrenilen döngü ve koşul yapılarıyla algoritma problemleri çözüldü.
 - **gun07_git_random:** Git geçmişi inceleme komutları (` git status`, ` git log --oneline`, ` git diff`) ve  `random` modülü çalışıldı.
-
+-**proje_tahmin_oyunu:**1 ile 100 arasında bilgisayara sayı tutturup tahmin etme oyunu yapıldı(`while`,`break`,`random`,`randint`,`isdigit()`)çalışıldı.
 ## Kodlar Nasıl Çalıştırılır?
 İlgili günün klasörüne gidip terminale aşağıdaki komutu yazarak Python dosyalarını çalıştırabilirsiniz:
 

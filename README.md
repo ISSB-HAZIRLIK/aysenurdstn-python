@@ -17,3 +17,20 @@ Merhaba,Ben Ayşe Nur Yazılım geliştirme ve Python becerilerimi pekiştirmek 
 ```bash
 python dosya_adi.py
 ```
+## 🎲 Sayı Tahmin Oyunu
+
+**Oyun Ne Yapıyor?**  
+Bilgisayarın 1 ile 100 arasında rastgele tuttuğu sayıyı, verilen ipuçlarıyla **7 deneme hakkı** içinde bulmaya çalıştığınız konsol tabanlı bir Python oyunudur.
+
+**Özellikleri:**
+* **Rastgele Sayı & İpuçları:** Her oyunda yeni sayı tutar; *"Daha büyük"* veya *"Daha küçük"* şeklinde yönlendirir.
+* **7 Hak Sınırı:** 7 denemede bulunamazsa oyunu bitirir ve doğru sayıyı gösterir.
+* **Hata Kontrolü (`isdigit`):** Sayı yerine harf girildiğinde program çökmez, uyarı verir.
+* **Tekrar Oynama:** Oyun sonunda `evet/hayır` seçeneği ile yeniden başlatılabilir.
+
+**Nasıl Çalıştırılır?**  
+Terminalde proje klasörüne gelip aşağıdaki komutu çalıştırın:
+```bash
+python oyun.py
+```
+
